@@ -1,0 +1,27 @@
+GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "OCP"
+     Description "OCP_G3"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewWornModel 1
+      PreviewModel "{6075675D15317A2D}Assets/Characters/Uniforms/Jacket_BDU_M81/Jacket_BDU_M81.xob"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+   ItemModel "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   DeflatedModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+  }
+ }
+}

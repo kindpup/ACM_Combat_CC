@@ -1,0 +1,27 @@
+GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{EEFEA25F6A856F7F}XOB/crye_g3_shirt_rolled/Hyoon AOR1/TOP_G3_FL.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "Hyoon AOR1"
+     Description "Hyoon AOR1_G3"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewWornModel 1
+      PreviewModel "{6075675D15317A2D}Assets/Characters/Uniforms/Jacket_BDU_M81/Jacket_BDU_M81.xob"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{02D35433E78772EC}XOB/crye_g3_shirt_rolled/Hyoon AOR1/TOP_G3.xob"
+   ItemModel "{EEFEA25F6A856F7F}XOB/crye_g3_shirt_rolled/Hyoon AOR1/TOP_G3_FL.xob"
+   DeflatedModel "{02D35433E78772EC}XOB/crye_g3_shirt_rolled/Hyoon AOR1/TOP_G3.xob"
+  }
+ }
+}

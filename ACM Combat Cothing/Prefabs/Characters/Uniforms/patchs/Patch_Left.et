@@ -1,0 +1,121 @@
+GameEntity {
+ ID "6AD8A6223ECD3C9C"
+ components {
+  ParametricMaterialInstanceComponent "{6AD8A6220FBAD59C}" {
+   UserParamAlpha 0
+   ApplyPropertiesWhenMeshChanged 1
+  }
+  Persistence "{6AD8A6220FBAD594}" {
+  }
+  MeshObject "{6AD8A6220FBACA3A}" {
+   Object "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+   LODFactors {
+   }
+   InheritVisibility 1
+  }
+  RigidBody "{6AD8A6220FBACA36}" {
+   Mass 1.5
+   LinearDamping 0.2
+   AngularDamping 0.4
+   SimState None
+   ModelGeometry 1
+  }
+  SCR_HeadgearInventoryItemComponent "{6AD8A6220FBACB01}" {
+   Attributes SCR_ItemAttributeCollection "{6AD8A6220FBACB1A}" {
+    ItemDisplayName UIInfo "{6AD8A6220FBACAFD}" {
+     Name "Patch_Left"
+     Description "#AR-Headgear_BoonieHat_Description"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AD8A6220FBACAB9}" {
+     Weight 0.17
+     SizeSetupStrategy Manual
+     ItemVolume 300
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6AD8A6220FBACB47}" {
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 1.3
+      FOV 10
+      PreviewWornModel 1
+     }
+     SCR_HeadgearPhysicsObserverAttribute "{6AD8A6220FBACB76}" {
+     }
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{6AD8A6220FBB726F}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{6AD8A6220FBACB27}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{6AD8A6220FBACB26}" {
+      m_AffiliatedFactionKey "US"
+      m_iOutfitFactionValue 15
+     }
+    }
+   }
+  }
+  SCR_SoundDataComponent "{6AD8A6220FBB7287}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{6AD8A6220FBB729E}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_PICK_UP"
+    }
+    SCR_AudioSourceConfiguration "{6AD8A6220FBB7282}" {
+     m_sSoundProject "{12A94705DF2BFD25}Sounds/Items/_SharedData/PickUp/Items_PickUp_Generic.acp"
+     m_sSoundEventName "SOUND_EQUIP"
+     m_eFlags 0
+    }
+    SCR_AudioSourceConfiguration "{6AD8A6220FBB7286}" {
+     m_sSoundProject "{F62001ED6E9FA253}Sounds/Items/_SharedData/Drop/Items_Drop_Clothes.acp"
+     m_sSoundEventName "SOUND_DROP"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{6AD8A6220FBB72DB}" {
+   AreaType ACM_AVS_M_Patch_Left "{6AD8A6225BBCF21E}" {
+   }
+   WornModel "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+   ItemModel "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+   DeflatedModel "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+  }
+  ActionsManagerComponent "{6AD8A6220FBB714B}" {
+   ActionContexts {
+    UserActionContext "{6AD8A6220FBB72ED}" {
+     ContextName "default"
+     Position PointInfo "{6AD8A6220FBB72F8}" {
+      Offset 0 0.1 0
+     }
+    }
+   }
+   additionalActions {
+    SCR_EquipClothAction "{6AD8A6220FBB7127}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6AD8A6220FBB7104}" {
+      Name "#AR-Inventory_Equip"
+      m_sIconName "pick-up"
+     }
+     "Sort Priority" -10
+    }
+    SCR_PickUpItemAction "{6AD8A6220FBB7144}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo SCR_ActionUIInfo "{6AD8A6220FBB7151}" {
+      Name "#AR-Inventory_PickUp"
+      m_sIconName "pick-up"
+     }
+    }
+   }
+  }
+  NwkPhysicsMovementComponent "{6AD8A6220FBB7173}" {
+  }
+  RplComponent "{6AD8A6220FBB7179}" {
+   "Rpl State Override" Runtime
+   "Parent Node From Parent Entity" 0
+  }
+  Hierarchy "{6AD8A6220FBB717F}" {
+  }
+ }
+ coords 0 0 0
+}

@@ -11,7 +11,7 @@ MetaFileClass {
     }
    }
    MeshParams {
-    MeshParam "crye_g3_shirt_rolled_LOD0.001" {
+    MeshParam crye_g3_shirt_rolled {
     }
    }
    Common TXOCommonClass "{6AAE3121E11233D2}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {

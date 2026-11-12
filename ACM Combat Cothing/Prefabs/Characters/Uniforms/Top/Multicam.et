@@ -1,0 +1,27 @@
+GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{9FEE3A0CF5D37917}XOB/crye_g3_shirt_rolled/Multicam/crye_g3_shirt_rolled_LOD0_FL.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "Multicam"
+     Description "base"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewWornModel 1
+      PreviewModel "{6075675D15317A2D}Assets/Characters/Uniforms/Jacket_BDU_M81/Jacket_BDU_M81.xob"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{5DE6AE68BF644E71}XOB/crye_g3_shirt_rolled/Multicam/crye_g3_shirt_rolled_LOD0.xob"
+   ItemModel "{9FEE3A0CF5D37917}XOB/crye_g3_shirt_rolled/Multicam/crye_g3_shirt_rolled_LOD0_FL.xob"
+   DeflatedModel "{5DE6AE68BF644E71}XOB/crye_g3_shirt_rolled/Multicam/crye_g3_shirt_rolled_LOD0.xob"
+  }
+ }
+}
