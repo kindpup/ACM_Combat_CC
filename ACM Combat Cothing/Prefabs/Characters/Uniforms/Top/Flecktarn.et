@@ -5,10 +5,15 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
    Object "{35C364624151E1EA}XOB/crye_g3_shirt_rolled/Flecktarn/TOP_G3_FL.xob"
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   components {
+    ACM_ClothNodeStorageComponent "{6ACC7E57C10A0001}" {
+     StoragePurpose 0x40 0x1
+    }
+   }
    Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
     ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
-     Name "Flecktarn"
-     Description "Flecktarn_G3"
+     Name "Crye_G3_Flecktarn"
+     Description "Crye_G3_Flecktarn"
     }
     CustomAttributes {
      PreviewRenderAttributes "{555292467DA11B7C}" {
@@ -19,6 +24,16 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
    }
   }
   BaseLoadoutClothComponent "{5104869D194C627A}" {
+   Slots {
+    LoadoutSlotInfo Patch_Left {
+     AreaType ACM_AVS_M_Patch_Left "{6AD8A62287E0087B}" {
+     }
+    }
+    LoadoutSlotInfo Patch_Right {
+     AreaType ACM_AVS_M_Patch_Right "{6AD8A622B604859D}" {
+     }
+    }
+   }
    WornModel "{C0DC66C32CB8B3D0}XOB/crye_g3_shirt_rolled/Flecktarn/TOP_G3.xob"
    ItemModel "{35C364624151E1EA}XOB/crye_g3_shirt_rolled/Flecktarn/TOP_G3_FL.xob"
    DeflatedModel "{C0DC66C32CB8B3D0}XOB/crye_g3_shirt_rolled/Flecktarn/TOP_G3.xob"

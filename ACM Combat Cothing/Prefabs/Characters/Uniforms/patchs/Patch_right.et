@@ -8,7 +8,7 @@ GameEntity {
   Persistence "{6AD8A6220FBAD594}" {
   }
   MeshObject "{6AD8A6220FBACA3A}" {
-   Object "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+   Object "{99FCB45E5178F3A1}XOB/Patchs/RightArm/Patch_Right.xob"
    LODFactors {
    }
    InheritVisibility 1
@@ -73,8 +73,8 @@ GameEntity {
   BaseLoadoutClothComponent "{6AD8A6220FBB72DB}" {
    AreaType ACM_AVS_M_Patch_Right "{6AD8A6226CFC5BDD}" {
    }
-   WornModel "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
-   ItemModel "{EE146D4AB827E514}XOB/Patchs/Patch_Left/Patch_Left.xob"
+   WornModel "{99FCB45E5178F3A1}XOB/Patchs/RightArm/Patch_Right.xob"
+   ItemModel "{99FCB45E5178F3A1}XOB/Patchs/RightArm/Patch_Right.xob"
   }
   ActionsManagerComponent "{6AD8A6220FBB714B}" {
    ActionContexts {

@@ -7,8 +7,8 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
     ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
-     Name "CRY_G3_Tiger_Stripe_Woodland"
-     Description "CRY_G3"
+     Name "Crye_G3_Trousers_Tiger_Stripe_Woodland"
+     Description "Crye_G3_Trousers_Tiger_Stripe_Woodland"
     }
     CustomAttributes {
      PreviewRenderAttributes "{555292467DA11B7C}" {
