@@ -1,4 +1,10 @@
 MatPBRBasic {
  BCRMap "{B420C5EDF087C99F}XOB/crye_g3_shirt_rolled/Multicam Black/Data/crye_g3_shirt_rolled_Multicam_Black_BCR.edds"
  NMOMap "{A37A8D6B2244F83B}XOB/crye_g3_shirt_rolled/crye_g3_shirt_rolled_NMO.edds"
+ DetailNormalPower 0.35
+ DetailNormalMap "{BB0E8D1C0CFB4BBB}Assets/_SharedData/Fabric/ST_Fabric_SyntheticGrid01_1m_NMO.edds"
+ DetailNormalMapUVTransform MatUVTransform "{748D8E3F7FAB7078}" {
+  TilingU 6
+  TilingV 6
+ }
 }

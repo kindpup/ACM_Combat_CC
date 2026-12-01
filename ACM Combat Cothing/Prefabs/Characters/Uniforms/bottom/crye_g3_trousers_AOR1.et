@@ -2,7 +2,13 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{0BFE60865A7016AE}XOB/cryeg3trousers_LOD0/AOR_1/g3 but.xob"
+   Object "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
+   Materials {
+    MaterialAssignClass "{5CCEB0FCD1EDF57C}" {
+     SourceMaterial "cryeg3trousers"
+     AssignedMaterial "{5CF46862D5BCF383}XOB/cryeg3trousers_LOD0/AOR_1/Data/cryeg3trousers.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
@@ -13,15 +19,21 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
     CustomAttributes {
      PreviewRenderAttributes "{555292467DA11B7C}" {
       PreviewWornModel 1
-      PreviewModel "{0BFE60865A7016AE}XOB/cryeg3trousers_LOD0/AOR_1/g3 but.xob"
+      PreviewModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
      }
     }
    }
   }
   BaseLoadoutClothComponent "{5104869D194C627A}" {
-   WornModel "{0BFE60865A7016AE}XOB/cryeg3trousers_LOD0/AOR_1/g3 but.xob"
-   ItemModel "{AE1F362DE14DB771}XOB/cryeg3trousers_LOD0/AOR_1/g3 but_FL.xob"
-   DeflatedModel "{0BFE60865A7016AE}XOB/cryeg3trousers_LOD0/AOR_1/g3 but.xob"
+   WornModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
+   WornMaterialsOverride {
+    "{5CF46862D5BCF383}XOB/cryeg3trousers_LOD0/AOR_1/Data/cryeg3trousers.emat"
+   }
+   ItemModel "{B8FA5AE116F901B9}XOB/cryeg3trousers_LOD0/OCP/g3 but_FL.xob"
+   ItemMaterialsOverride {
+    "{5CF46862D5BCF383}XOB/cryeg3trousers_LOD0/AOR_1/Data/cryeg3trousers.emat"
+   }
+   DeflatedModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
   }
  }
 }

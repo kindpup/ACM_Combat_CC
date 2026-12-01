@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{D0EEC1F02CDEF7E5}Assets/crye_g3_shirt_rolled/deta/crye_g3_shirt_rolled__multicam_NMO.edds"
+ Name "{D0EEC1F02CDEF7E5}XOB/crye_g3_shirt_rolled/Multicam/Data/crye_g3_shirt_rolled__multicam_NMO.edds"
  Configurations {
   TIFFResourceClass PC : "{A968DA7F9A1E3A3E}Configs/System/ResourceTypes/PC/TextureNType.conf" {
    FormatCompress Best

@@ -2,7 +2,13 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{953EC9F5F864803D}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/g3 but_FL.xob"
+   Object "{B8FA5AE116F901B9}XOB/cryeg3trousers_LOD0/OCP/g3 but_FL.xob"
+   Materials {
+    MaterialAssignClass "{948BDBC3A4C7896C}" {
+     SourceMaterial "cryeg3trousers"
+     AssignedMaterial "{EAE0839B0DF6FA7B}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/Data/cryeg3trousers.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
@@ -19,9 +25,15 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
    }
   }
   BaseLoadoutClothComponent "{5104869D194C627A}" {
-   WornModel "{74CB0F1B09301833}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/g3 but.xob"
-   ItemModel "{953EC9F5F864803D}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/g3 but_FL.xob"
-   DeflatedModel "{953EC9F5F864803D}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/g3 but_FL.xob"
+   WornModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
+   WornMaterialsOverride {
+    "{EAE0839B0DF6FA7B}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/Data/cryeg3trousers.emat"
+   }
+   ItemModel "{B8FA5AE116F901B9}XOB/cryeg3trousers_LOD0/OCP/g3 but_FL.xob"
+   ItemMaterialsOverride {
+    "{EAE0839B0DF6FA7B}XOB/cryeg3trousers_LOD0/Tiger Stripe Woodland/Data/cryeg3trousers.emat"
+   }
+   DeflatedModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
   }
  }
 }

@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{08A86B2C08E9A0D4}Assets/crye_g3_shirt_rolled/EMR/Data/crye_g3_shirt_rolled_EMR_BCR.edds"
+ Name "{08A86B2C08E9A0D4}XOB/crye_g3_shirt_rolled/EMR/Data/crye_g3_shirt_rolled_EMR_BCR.edds"
  Configurations {
   TIFFResourceClass PC : "{EAB5DE3219F9CBA8}Configs/System/ResourceTypes/PC/TextureColorMap.conf" {
    FormatCompress Best

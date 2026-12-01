@@ -2,7 +2,13 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{BBFE41A4B14537D6}XOB/crye_g3_shirt_rolled/Kryptek 1/TOP_G3_FL.xob"
+   Object "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   Materials {
+    MaterialAssignClass "{24D4EFEC9227E920}" {
+     SourceMaterial "Material"
+     AssignedMaterial "{E3C9DD0283A83547}XOB/crye_g3_shirt_rolled/Kryptek 1/Data/Material.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    components {
@@ -34,9 +40,15 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
      }
     }
    }
-   WornModel "{E3104FA3F4FCC1E4}XOB/crye_g3_shirt_rolled/Kryptek 1/TOP_G3.xob"
-   ItemModel "{BBFE41A4B14537D6}XOB/crye_g3_shirt_rolled/Kryptek 1/TOP_G3_FL.xob"
-   DeflatedModel "{E3104FA3F4FCC1E4}XOB/crye_g3_shirt_rolled/Kryptek 1/TOP_G3.xob"
+   WornModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+   WornMaterialsOverride {
+    "{E3C9DD0283A83547}XOB/crye_g3_shirt_rolled/Kryptek 1/Data/Material.emat"
+   }
+   ItemModel "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   ItemMaterialsOverride {
+    "{E3C9DD0283A83547}XOB/crye_g3_shirt_rolled/Kryptek 1/Data/Material.emat"
+   }
+   DeflatedModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
   }
  }
 }

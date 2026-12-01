@@ -34,12 +34,15 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
      }
     }
    }
-   WornModel "{0C99161E7BCE8919}XOB/crye_g3_shirt_rolled/Afghan_NDS/Afghan_NDS.xob"
+   WornModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+   WornMaterialsOverride {
+    "{C33B9F573D96CDB1}XOB/crye_g3_shirt_rolled/Afghan_NDS/Data/Material.emat"
+   }
    ItemModel "{3E30A262D67B605F}XOB/crye_g3_shirt_rolled/Afghan_NDS/Afghan_NDS_FL.xob"
    OverrideMeshesToHide + {
     "Torso" "Torso"
    }
-   DeflatedModel "{0C99161E7BCE8919}XOB/crye_g3_shirt_rolled/Afghan_NDS/Afghan_NDS.xob"
+   DeflatedModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
   }
  }
 }

@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{3070D0BED19EF24A}Assets/crye_g3_shirt_rolled/EMR/Data/crye_g3_shirt_rolled_EMR_NMO.edds"
+ Name "{3070D0BED19EF24A}XOB/crye_g3_shirt_rolled/EMR/Data/crye_g3_shirt_rolled_EMR_NMO.edds"
  Configurations {
   TIFFResourceClass PC : "{A968DA7F9A1E3A3E}Configs/System/ResourceTypes/PC/TextureNType.conf" {
    FormatCompress Best

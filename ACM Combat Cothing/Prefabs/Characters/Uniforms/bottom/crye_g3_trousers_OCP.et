@@ -13,7 +13,7 @@ GameEntity : "{27DABFBB719485AA}Prefabs/Characters/Uniforms/Pants_US_BDU_base.et
     CustomAttributes {
      PreviewRenderAttributes "{555292467DA11B7C}" {
       PreviewWornModel 1
-      PreviewModel "{600669816631C65C}XOB/cryeg3trousers_LOD0/Afghan_NDS/butt_Afghan_NDS.xob"
+      PreviewModel "{D798C959E589E250}XOB/cryeg3trousers_LOD0/OCP/g3 but.xob"
      }
     }
    }

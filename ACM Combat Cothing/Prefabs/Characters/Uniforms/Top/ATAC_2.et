@@ -2,7 +2,13 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{B8D223DB809C6389}XOB/crye_g3_shirt_rolled/ATAC_2/TOP_G3_FL.xob"
+   Object "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   Materials {
+    MaterialAssignClass "{02A1D7663E629188}" {
+     SourceMaterial "Material"
+     AssignedMaterial "{67B7C246240E13EF}XOB/crye_g3_shirt_rolled/ATAC_2/Data/Material.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    components {
@@ -35,7 +41,10 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
     }
    }
    WornModel "{B442E6D0FB691592}XOB/crye_g3_shirt_rolled/ATAC_2/TOP_G3.xob"
-   ItemModel "{B8D223DB809C6389}XOB/crye_g3_shirt_rolled/ATAC_2/TOP_G3_FL.xob"
+   ItemModel "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   ItemMaterialsOverride {
+    "{67B7C246240E13EF}XOB/crye_g3_shirt_rolled/ATAC_2/Data/Material.emat"
+   }
    DeflatedModel "{B442E6D0FB691592}XOB/crye_g3_shirt_rolled/ATAC_2/TOP_G3.xob"
   }
  }

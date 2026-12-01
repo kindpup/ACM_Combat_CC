@@ -2,7 +2,13 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{668F93500E2393D5}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/TOP_G3_FL.xob"
+   Object "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   Materials {
+    MaterialAssignClass "{33F9DA28E72240A7}" {
+     SourceMaterial "Material"
+     AssignedMaterial "{E645634D5D2CCBF6}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/Data/Material.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    components {
@@ -34,9 +40,15 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
      }
     }
    }
-   WornModel "{D6C0944D9B7E83DB}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/TOP_G3.xob"
-   ItemModel "{668F93500E2393D5}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/TOP_G3_FL.xob"
-   DeflatedModel "{D6C0944D9B7E83DB}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/TOP_G3.xob"
+   WornModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+   WornMaterialsOverride {
+    "{E645634D5D2CCBF6}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/Data/Material.emat"
+   }
+   ItemModel "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   ItemMaterialsOverride {
+    "{E645634D5D2CCBF6}XOB/crye_g3_shirt_rolled/Tiger Stripe Desert/Data/Material.emat"
+   }
+   DeflatedModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
   }
  }
 }

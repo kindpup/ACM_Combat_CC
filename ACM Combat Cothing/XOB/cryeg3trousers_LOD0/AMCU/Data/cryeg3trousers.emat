@@ -1,4 +1,10 @@
 MatPBRBasic {
  BCRMap "{B88550CDCE49474E}XOB/cryeg3trousers_LOD0/AMCU/Data/cryeg3trousers_AMCU_BCR.edds"
  NMOMap "{6DF35DDD95B3D8B7}XOB/cryeg3trousers_LOD0/deta/cryeg3trousers_NMO.edds"
+ DetailNormalPower 0.35
+ DetailNormalMap "{BB0E8D1C0CFB4BBB}Assets/_SharedData/Fabric/ST_Fabric_SyntheticGrid01_1m_NMO.edds"
+ DetailNormalMapUVTransform MatUVTransform "{5F6FB1FA63267769}" {
+  TilingU 6
+  TilingV 6
+ }
 }

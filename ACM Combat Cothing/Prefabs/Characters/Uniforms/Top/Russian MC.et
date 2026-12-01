@@ -2,7 +2,13 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
  ID "5104869D194C6243"
  components {
   MeshObject "{5104869D194C6262}" {
-   Object "{CE22B57642D88791}XOB/crye_g3_shirt_rolled/Russian MC/TOP_G3_FL.xob"
+   Object "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   Materials {
+    MaterialAssignClass "{2F06268DC89B5B8C}" {
+     SourceMaterial "Material"
+     AssignedMaterial "{D1397C7F840FCB4B}XOB/crye_g3_shirt_rolled/Russian MC/Data/Material.emat"
+    }
+   }
   }
   SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
    components {
@@ -34,9 +40,15 @@ GameEntity : "{8A5424D1A2AA6595}Prefabs/Characters/Uniforms/Jacket_US_BDU_base.e
      }
     }
    }
-   WornModel "{EB6DDB8588A4D0EB}XOB/crye_g3_shirt_rolled/Russian MC/TOP_G3.xob"
-   ItemModel "{CE22B57642D88791}XOB/crye_g3_shirt_rolled/Russian MC/TOP_G3_FL.xob"
-   DeflatedModel "{EB6DDB8588A4D0EB}XOB/crye_g3_shirt_rolled/Russian MC/TOP_G3.xob"
+   WornModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
+   WornMaterialsOverride {
+    "{D1397C7F840FCB4B}XOB/crye_g3_shirt_rolled/Russian MC/Data/Material.emat"
+   }
+   ItemModel "{C49A00207A137FC4}XOB/crye_g3_shirt_rolled/OCP/TOP_G3_FL.xob"
+   ItemMaterialsOverride {
+    "{D1397C7F840FCB4B}XOB/crye_g3_shirt_rolled/Russian MC/Data/Material.emat"
+   }
+   DeflatedModel "{EC9186897CCD6FCC}XOB/crye_g3_shirt_rolled/OCP/TOP_G3.xob"
   }
  }
 }
